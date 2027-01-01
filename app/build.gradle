@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace 'com.prsocial.webview'
+    namespace 'com.prsocialv2.webview'
     compileSdk 34
 
     defaultConfig {
