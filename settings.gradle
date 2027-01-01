@@ -1,0 +1,2 @@
+ootProject.name = "PrSocialWebView"
+include(":app")
